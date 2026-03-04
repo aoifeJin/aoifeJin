@@ -14,6 +14,6 @@ Currently self-studying and building projects using Power BI to develop practica
 Projects coming soon.
 
 Planned projects:
-- Zara Retail Sales Analysis
+- Retail Sales Analysis
 - Customer Segmentation Analysis
 - Sales Dashboard (Power BI)
