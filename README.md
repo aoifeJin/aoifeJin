@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hey there!👋
+I'm Aoife, a data science student at Dublin City University, Ireland.  
 
-<!--
-**aoifeJin/aoifeJin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am interested in Data Analytics, Business Analytics, and Data Visualization  
 
-Here are some ideas to get you started:
+I enjoy working with data to uncover insights and support data-driven decision making.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently self-studying and building projects using Power BI to develop practical skills in business analytics.
+
+---
+
+## Projects
+
+Projects coming soon.
+
+Planned projects:
+- Zara Retail Sales Analysis
+- Customer Segmentation Analysis
+- Sales Dashboard (Power BI)
